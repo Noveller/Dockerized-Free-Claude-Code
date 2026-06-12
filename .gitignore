@@ -1,0 +1,5 @@
+.claude/
+nohup.out
+__pycache__
+*.pyc
+.env
